@@ -1,0 +1,15 @@
+{
+  "name": "aymu",
+  "owner": {
+    "name": "Aymu",
+    "url": "https://aymu.dev"
+  },
+  "description": "Aymu plugins for Claude Code: search and install Astro templates and sections.",
+  "plugins": [
+    {
+      "name": "aymu",
+      "source": "./",
+      "description": "Search and install Astro website templates and sections from the Aymu library into your project."
+    }
+  ]
+}
