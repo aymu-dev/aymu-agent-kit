@@ -2,8 +2,10 @@
   "name": "aymu",
   "version": "1.0.0",
   "description": "Search and install Astro website templates and sections from the Aymu library into your project.",
-  "author": { "name": "Aymu", "url": "https://aymu.dev" },
+  "author": { "name": "Aymu", "email": "support@aymu.dev" },
   "homepage": "https://aymu.dev/docs/mcp",
   "repository": "https://github.com/aymu-dev/aymu-agent-kit",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": ["astro", "tailwind", "templates", "sections", "website", "mcp"],
+  "logo": "assets/logo-512.png"
 }
