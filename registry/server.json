@@ -3,9 +3,26 @@
   "name": "dev.aymu/aymu",
   "title": "Aymu",
   "description": "Search and install Astro website templates and sections into your project. OAuth sign-in.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://aymu.dev/docs/mcp",
+  "repository": {
+    "url": "https://github.com/aymu-dev/aymu-agent-kit",
+    "source": "github",
+    "id": "1477566724"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/aymu-dev/aymu-agent-kit/main/assets/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://mcp.aymu.dev/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.aymu.dev/mcp"
+    }
   ]
 }
