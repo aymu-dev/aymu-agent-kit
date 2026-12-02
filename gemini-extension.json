@@ -1,0 +1,12 @@
+{
+  "name": "aymu",
+  "version": "1.0.1",
+  "description": "Search and install Astro website templates and sections from the Aymu library into your project. Signed, checksummed releases; nothing is overwritten without your approval.",
+  "contextFileName": "skills/aymu-astro/SKILL.md",
+  "mcpServers": {
+    "aymu": {
+      "type": "http",
+      "url": "https://mcp.aymu.dev/mcp"
+    }
+  }
+}
